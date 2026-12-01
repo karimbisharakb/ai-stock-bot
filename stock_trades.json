@@ -4539,14 +4539,24 @@
   ],
   "top_picks": [
     {
+      "ticker": "AAPL",
+      "score": 7,
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "conviction": "medium",
+      "reasoning": "AAPL holds bullish structure above both moving averages with RSI at 53.8 and positive MACD, providing room to run if the $361 resistance breaks cleanly into new highs. Bull regime permits entry at score 7, though deceleration in 1M momentum and analyst consensus below current price cap conviction to medium.",
+      "price_target": 375.0,
+      "key_risk": "Rejection at the 52-week high creates a double-top technical pattern with downside toward MA50 at $343, compounded by stretched valuation at 33.5x forward P/E with street targets already below current price."
+    },
+    {
       "ticker": "AMD",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "AMD's 51% upside to analyst targets and forward P/E of 24x represent compelling value given 44.7% revenue growth and AI/data center GPU optionality via MI300X adoption among hyperscalers. RSI near 40 and exhausting sell volume suggest a potential bottoming structure near critical 200-MA support, offering an asymmetric entry for a medium-term recovery trade.",
-      "price_target": 580.0,
-      "key_risk": "A break below the 200-MA (~$421) on elevated volume would invalidate the setup and likely trigger a sharp leg lower toward the $380\u2013$390 range."
+      "reasoning": "AMD's forward P/E of 24x on 44.7% revenue growth presents a compelling risk/reward asymmetry at current depressed levels, with a 51% gap to analyst consensus driven by credible AI/data center GPU tailwinds from the MI300X cycle. The technical weakness is acknowledged, but the BULL regime and deeply discounted valuation relative to growth quality justify initiating a medium-term position ahead of a potential 200-MA reclaim.",
+      "price_target": 540.0,
+      "key_risk": "Failure to reclaim the $435 200-MA support and any negative MI300X demand signals versus NVIDIA Blackwell could accelerate a retest of the $380\u2013$400 support zone, invalidating the thesis."
     },
     {
       "ticker": "PLTR",
@@ -4554,19 +4564,9 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "PLTR's elite margin profile, 96% revenue growth, and analyst consensus target near $222 justify a medium-term position in a BULL regime with 31.8% upside available; the stock is holding well above its 200-DMA with MACD support suggesting the intermediate pullback is maturing. Entry here captures potential mean-reversion toward the 50-DMA and beyond as AI/defense tailwinds reassert.",
+      "reasoning": "PLTR holds well above MA200 support with elite margins, 96% revenue growth, and a 31.8% analyst upside target in a confirmed bull regime, making this a viable medium-term growth entry near consolidation lows. The neutral RSI and positive MACD provide a reasonable risk/reward entry before a potential reclaim of the $182 MA50 level.",
       "price_target": 220.0,
-      "key_risk": "Federal budget cuts or DOGE-driven defense/intelligence spending freezes could gap the stock below its 200-DMA support near $154, invalidating the thesis."
-    },
-    {
-      "ticker": "TSM",
-      "score": 7,
-      "action": "BUY",
-      "strategy": "MEDIUM",
-      "conviction": "medium",
-      "reasoning": "TSM trades at a compelling 25%+ discount to its 52-week high with 15.6x forward P/E, 51% gross margins, and a $587 analyst consensus target implying 60% upside \u2014 fundamentals justify accumulation at these levels. The BULL market regime supports full Kelly sizing despite bearish technicals, as the valuation discount provides meaningful margin of safety.",
-      "price_target": 490.0,
-      "key_risk": "U.S.-China cross-strait geopolitical escalation or expanded semiconductor export controls could overwhelm the fundamental value case and push shares toward the mid-$340s support."
+      "key_risk": "Federal budget uncertainty, DOGE-driven contract freezes, or any deceleration in AIP government contract velocity could violently compress the premium 66x forward multiple with limited earnings cushion as protection."
     }
   ],
   "regime": "BULL",
@@ -4582,5 +4582,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-01 04:10"
+  "last_run": "2026-12-01 07:35"
 }
