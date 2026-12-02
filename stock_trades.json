@@ -17,9 +17,9 @@
       "key_risk": "Continued downside momentum with no technical base confirmed \u2014 price below both MAs with distribution volume means this could fall further to $215 support before any meaningful reversal.",
       "earnings_play": false,
       "trail_high": 271.76,
-      "last_price": 258.74,
-      "last_pnl_pct": 8.76,
-      "days_held": 32,
+      "last_price": 262.48,
+      "last_pnl_pct": 10.33,
+      "days_held": 33,
       "status": "OPEN",
       "live": false
     },
@@ -39,9 +39,9 @@
       "key_risk": "Azure growth disappoints below the ~29\u201331% market expectation, triggering a technical breakdown with limited near-term support.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 487.2,
+      "last_price": 475.46,
       "last_pnl_pct": NaN,
-      "days_held": 7,
+      "days_held": 8,
       "status": "OPEN",
       "live": false
     },
@@ -61,9 +61,9 @@
       "key_risk": "A macro-driven ad spending pullback from recession fears or tariff uncertainty hitting SMB advertisers could flush the stock toward the $520 52-week range low.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 633.47,
+      "last_price": 647.97,
       "last_pnl_pct": NaN,
-      "days_held": 7,
+      "days_held": 8,
       "status": "OPEN",
       "live": false
     },
@@ -83,9 +83,9 @@
       "key_risk": "AI search displacement by ChatGPT or Perplexity could erode the core search revenue base (~55% of revenue), triggering a violent repricing that invalidates the value thesis.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 291.78,
+      "last_price": 296.6,
       "last_pnl_pct": NaN,
-      "days_held": 6,
+      "days_held": 7,
       "status": "OPEN",
       "live": false
     },
@@ -104,10 +104,10 @@
       "reasoning": "At 9.2x forward P/E with 103% YoY revenue growth and 62.5% gross margins, NVDA is fundamentally mispriced even after accounting for export control headwinds and peak earnings risk. Bull regime permits entry at current score with a wide stop given the structural downtrend, targeting mean reversion toward the 200-DMA zone rather than a full analyst target.",
       "key_risk": "U.S. export control escalation on AI chips to China could immediately compress data center revenue by 20-25%, invalidating the fundamental valuation case and accelerating the downtrend below key support.",
       "earnings_play": false,
-      "trail_high": 152.55,
-      "last_price": 152.55,
-      "last_pnl_pct": 0.0,
-      "days_held": 0,
+      "trail_high": 156.67,
+      "last_price": 156.67,
+      "last_pnl_pct": 2.7,
+      "days_held": 1,
       "status": "OPEN",
       "live": false
     }
@@ -4535,28 +4535,22 @@
     {
       "date": "2026-12-01",
       "value": NaN
+    },
+    {
+      "date": "2026-12-02",
+      "value": NaN
     }
   ],
   "top_picks": [
-    {
-      "ticker": "AAPL",
-      "score": 7,
-      "action": "BUY",
-      "strategy": "MEDIUM",
-      "conviction": "medium",
-      "reasoning": "AAPL holds bullish structure above both moving averages with RSI at 53.8 and positive MACD, providing room to run if the $361 resistance breaks cleanly into new highs. Bull regime permits entry at score 7, though deceleration in 1M momentum and analyst consensus below current price cap conviction to medium.",
-      "price_target": 375.0,
-      "key_risk": "Rejection at the 52-week high creates a double-top technical pattern with downside toward MA50 at $343, compounded by stretched valuation at 33.5x forward P/E with street targets already below current price."
-    },
     {
       "ticker": "AMD",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "AMD's forward P/E of 24x on 44.7% revenue growth presents a compelling risk/reward asymmetry at current depressed levels, with a 51% gap to analyst consensus driven by credible AI/data center GPU tailwinds from the MI300X cycle. The technical weakness is acknowledged, but the BULL regime and deeply discounted valuation relative to growth quality justify initiating a medium-term position ahead of a potential 200-MA reclaim.",
-      "price_target": 540.0,
-      "key_risk": "Failure to reclaim the $435 200-MA support and any negative MI300X demand signals versus NVIDIA Blackwell could accelerate a retest of the $380\u2013$400 support zone, invalidating the thesis."
+      "reasoning": "AMD's 39% upside to analyst consensus is underpinned by a credible AI/data center earnings inflection with forward P/E collapsing to 26x, making current weakness a medium-term accumulation opportunity. Bull regime permits entry at score 7 despite technical headwinds, as the fundamental setup outweighs near-term momentum deterioration.",
+      "price_target": 580.0,
+      "key_risk": "Failure to reclaim the 50-day MA ($540) amid continued NVIDIA dominance or macro deterioration could extend the distribution phase toward the 200-day MA support at $436."
     },
     {
       "ticker": "PLTR",
@@ -4564,9 +4558,19 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "PLTR holds well above MA200 support with elite margins, 96% revenue growth, and a 31.8% analyst upside target in a confirmed bull regime, making this a viable medium-term growth entry near consolidation lows. The neutral RSI and positive MACD provide a reasonable risk/reward entry before a potential reclaim of the $182 MA50 level.",
+      "reasoning": "PLTR's pullback-within-uptrend setup with intact MA200 support, elite 50%+ margins, and 96% YoY revenue growth justifies a medium-term long targeting the analyst consensus near $220 in a confirmed bull regime. Entry here offers ~22% upside with the $170 stop honoring the research lean, pending volume confirmation above $182.",
       "price_target": 220.0,
-      "key_risk": "Federal budget uncertainty, DOGE-driven contract freezes, or any deceleration in AIP government contract velocity could violently compress the premium 66x forward multiple with limited earnings cushion as protection."
+      "key_risk": "Federal contract delays or DoD budget cuts could rapidly reprice a stock trading at 71x forward earnings with zero margin for narrative disappointment."
+    },
+    {
+      "ticker": "TSM",
+      "score": 7,
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "conviction": "medium",
+      "reasoning": "TSM trades at a compelling discount (P/E 23.7x with 50%+ revenue growth, 51% margins) with a $590 analyst target implying 56% upside, making the fundamental risk/reward asymmetry attractive for patient capital in a bull regime. The bounce off oversold RSI with bullish MACD provides a tactical entry, though price must reclaim the 200-MA at $402 to confirm trend reversal.",
+      "price_target": 480.0,
+      "key_risk": "Taiwan Strait geopolitical escalation or hawkish U.S. export control policy could compress the multiple sharply regardless of fundamental quality, invalidating the thesis before price targets are reached."
     }
   ],
   "regime": "BULL",
@@ -4582,5 +4586,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-01 07:35"
+  "last_run": "2026-12-02 12:03"
 }
