@@ -17,8 +17,8 @@
       "key_risk": "Continued downside momentum with no technical base confirmed \u2014 price below both MAs with distribution volume means this could fall further to $215 support before any meaningful reversal.",
       "earnings_play": false,
       "trail_high": 271.76,
-      "last_price": 258.36,
-      "last_pnl_pct": 8.6,
+      "last_price": 259.02,
+      "last_pnl_pct": 8.88,
       "days_held": 34,
       "status": "OPEN",
       "live": false
@@ -39,7 +39,7 @@
       "key_risk": "Azure growth disappoints below the ~29\u201331% market expectation, triggering a technical breakdown with limited near-term support.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 467.1,
+      "last_price": 467.65,
       "last_pnl_pct": NaN,
       "days_held": 9,
       "status": "OPEN",
@@ -61,7 +61,7 @@
       "key_risk": "A macro-driven ad spending pullback from recession fears or tariff uncertainty hitting SMB advertisers could flush the stock toward the $520 52-week range low.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 633.87,
+      "last_price": 629.07,
       "last_pnl_pct": NaN,
       "days_held": 9,
       "status": "OPEN",
@@ -83,7 +83,7 @@
       "key_risk": "AI search displacement by ChatGPT or Perplexity could erode the core search revenue base (~55% of revenue), triggering a violent repricing that invalidates the value thesis.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 287.93,
+      "last_price": 287.02,
       "last_pnl_pct": NaN,
       "days_held": 8,
       "status": "OPEN",
@@ -105,8 +105,8 @@
       "key_risk": "U.S. export control escalation on AI chips to China could immediately compress data center revenue by 20-25%, invalidating the fundamental valuation case and accelerating the downtrend below key support.",
       "earnings_play": false,
       "trail_high": 156.67,
-      "last_price": 151.26,
-      "last_pnl_pct": -0.85,
+      "last_price": 149.65,
+      "last_pnl_pct": -1.9,
       "days_held": 2,
       "status": "OPEN",
       "live": false
@@ -4547,14 +4547,14 @@
   ],
   "top_picks": [
     {
-      "ticker": "AAPL",
-      "score": 7,
+      "ticker": "PLTR",
+      "score": 8,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "AAPL holds above both MA50 and MA200 in a bull regime, and RSI approaching oversold at 38.8 sets up a mean-reversion entry with Services/AI catalyst potential over the next 1-2 quarters. The long-term structural trend remains intact despite short-term tape deterioration, justifying a medium-conviction dip entry near current support.",
-      "price_target": 365.0,
-      "key_risk": "Failure to demonstrate measurable AI monetization or Services ARPU growth in the next earnings print could trigger rapid multiple compression from an already stretched 38x trailing P/E."
+      "reasoning": "PLTR is coiling constructively above MA50 support with bullish MACD, RSI headroom, and analyst consensus pointing to 21%+ upside driven by AI/government contract momentum. Bull regime conditions justify full Kelly sizing on a score-8 setup with elite margin profile supporting premium valuation.",
+      "price_target": 220.0,
+      "key_risk": "Thin volume fails to confirm the recent 12% weekly surge, leaving the stock vulnerable to a sharp reversal if MA50 breaks or any hypergrowth execution miss triggers multiple compression at 72x forward earnings."
     },
     {
       "ticker": "AMD",
@@ -4562,19 +4562,19 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "RSI approaching oversold at 36.9 with MACD turning bullish creates a mean-reversion setup, while 33% upside to analyst target and reasonable 27.6x forward P/E on 44.7% revenue growth justifies accumulation in a bull regime. AMD's AI data center exposure via MI300X provides a credible catalyst to reclaim the 50-day MA and beyond over the medium term.",
-      "price_target": 646.82,
-      "key_risk": "Low institutional volume (0.51x normal) and ROCm software stack friction could stall any recovery if Blackwell ramp accelerates customer deferrals away from AMD."
+      "reasoning": "AMD sits in a proven oversold accumulation zone with RSI at 36.8, a 33% analyst upside target, and forward P/E of 27x against 44.7% revenue growth providing a compelling risk/reward in a bull regime. The MA200 at $439 provides a structurally sound stop anchor while the MA50 at $534 represents a realistic near-term recovery target as AI/data center sentiment improves.",
+      "price_target": 534.0,
+      "key_risk": "Failure to demonstrate MI300X GPU share gains against NVIDIA in upcoming hyperscaler commentary could trigger a retest of MA200 support at $439, negating the entire thesis."
     },
     {
-      "ticker": "PLTR",
+      "ticker": "TSM",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "PLTR trades in confirmed bullish structure above both key moving averages with RSI at 57.3 providing upside room, 96% revenue growth and 50%+ margins justifying premium valuation, and analyst consensus targeting $223 implying 22% upside. Bull regime permits entry at this score, and AIP-driven federal contract momentum remains the core catalyst for multiple expansion.",
-      "price_target": 220.0,
-      "key_risk": "U.S. government budget disruptions, DOGE-driven defense spending cuts, or procurement freezes could rapidly compress the 71x forward multiple and eliminate revenue visibility."
+      "reasoning": "TSM trades at a compelling 16x forward P/E with 51% margins and 51% revenue growth, offering 57% upside to analyst targets as the market misprices business quality for geopolitical risk. Bull regime enables entry despite weak technicals, as the fundamental discount is too large to ignore for an aggressive growth mandate.",
+      "price_target": 500.0,
+      "key_risk": "U.S.-China trade escalation or cross-strait military rhetoric could compress the multiple further regardless of exceptional fundamentals, with the stock still 8% below critical $402 technical support."
     }
   ],
   "regime": "BULL",
@@ -4590,5 +4590,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-03 16:07"
+  "last_run": "2026-12-03 18:42"
 }
