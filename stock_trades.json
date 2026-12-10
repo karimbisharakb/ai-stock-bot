@@ -17,9 +17,9 @@
       "key_risk": "Continued downside momentum with no technical base confirmed \u2014 price below both MAs with distribution volume means this could fall further to $215 support before any meaningful reversal.",
       "earnings_play": false,
       "trail_high": 271.76,
-      "last_price": 259.43,
-      "last_pnl_pct": 9.05,
-      "days_held": 40,
+      "last_price": 257.55,
+      "last_pnl_pct": 8.26,
+      "days_held": 41,
       "status": "OPEN",
       "live": false
     },
@@ -39,9 +39,9 @@
       "key_risk": "A macro-driven ad spending pullback from recession fears or tariff uncertainty hitting SMB advertisers could flush the stock toward the $520 52-week range low.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": NaN,
+      "last_price": 651.17,
       "last_pnl_pct": NaN,
-      "days_held": 15,
+      "days_held": 16,
       "status": "OPEN",
       "live": false
     },
@@ -61,9 +61,9 @@
       "key_risk": "AI search displacement by ChatGPT or Perplexity could erode the core search revenue base (~55% of revenue), triggering a violent repricing that invalidates the value thesis.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": NaN,
+      "last_price": 278.59,
       "last_pnl_pct": NaN,
-      "days_held": 14,
+      "days_held": 15,
       "status": "OPEN",
       "live": false
     }
@@ -4619,6 +4619,10 @@
     {
       "date": "2026-12-09",
       "value": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "value": NaN
     }
   ],
   "top_picks": [],
@@ -4635,5 +4639,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-09 02:22"
+  "last_run": "2026-12-10 04:32"
 }
