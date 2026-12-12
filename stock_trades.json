@@ -2,28 +2,6 @@
   "cash": NaN,
   "positions": [
     {
-      "time": "2026-11-24 01:08",
-      "ticker": "META",
-      "action": "BUY",
-      "strategy": "MEDIUM",
-      "shares": NaN,
-      "price": NaN,
-      "cost": NaN,
-      "target": 845.38,
-      "stop_loss": 520.0,
-      "score": 8,
-      "conviction": "medium",
-      "reasoning": "META's exceptional fundamentals \u2014 26% revenue growth, 31% margins, and a compelling 16.75x forward P/E \u2014 justify entry despite weak near-term technicals, as the market appears to be mispricing deceleration risk. A beat-and-raise on Q2 ad revenue with AI monetization color would be the catalyst to break the current consolidation and drive toward the $845 analyst target.",
-      "key_risk": "A macro-driven ad spending pullback from recession fears or tariff uncertainty hitting SMB advertisers could flush the stock toward the $520 52-week range low.",
-      "earnings_play": false,
-      "trail_high": NaN,
-      "last_price": 649.34,
-      "last_pnl_pct": NaN,
-      "days_held": 17,
-      "status": "OPEN",
-      "live": false
-    },
-    {
       "time": "2026-11-25 01:15",
       "ticker": "GOOG",
       "action": "BUY",
@@ -39,9 +17,9 @@
       "key_risk": "AI search displacement by ChatGPT or Perplexity could erode the core search revenue base (~55% of revenue), triggering a violent repricing that invalidates the value thesis.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 268.34,
+      "last_price": 264.8,
       "last_pnl_pct": NaN,
-      "days_held": 16,
+      "days_held": 17,
       "status": "OPEN",
       "live": false
     }
@@ -2631,6 +2609,33 @@
       "pnl_dollar": 2.52,
       "pnl_pct": 5.04,
       "sell_reason": "AI thesis break: SELL \u2014 the market regime has shifted to BEAR, MACD remains bearish, and the 1-month return of -7.75% signals deteriorating momentum that threatens to erase gains and push toward the $215 risk level identified at entry."
+    },
+    {
+      "time": "2026-11-24 01:08",
+      "ticker": "META",
+      "action": "SELL",
+      "strategy": "MEDIUM",
+      "shares": NaN,
+      "price": NaN,
+      "cost": NaN,
+      "target": 845.38,
+      "stop_loss": 520.0,
+      "score": 8,
+      "conviction": "medium",
+      "reasoning": "META's exceptional fundamentals \u2014 26% revenue growth, 31% margins, and a compelling 16.75x forward P/E \u2014 justify entry despite weak near-term technicals, as the market appears to be mispricing deceleration risk. A beat-and-raise on Q2 ad revenue with AI monetization color would be the catalyst to break the current consolidation and drive toward the $845 analyst target.",
+      "key_risk": "A macro-driven ad spending pullback from recession fears or tariff uncertainty hitting SMB advertisers could flush the stock toward the $520 52-week range low.",
+      "earnings_play": false,
+      "trail_high": NaN,
+      "last_price": 687.34,
+      "last_pnl_pct": NaN,
+      "days_held": 18,
+      "status": "CLOSED",
+      "live": false,
+      "sell_price": 687.34,
+      "sell_time": "2026-12-12 06:40",
+      "pnl_dollar": NaN,
+      "pnl_pct": NaN,
+      "sell_reason": "AI thesis break: SELL \u2014 RSI at 80.2 signals extreme overbought conditions in a bear market regime, making a mean-reversion pullback highly probable and protecting gains prudent."
     }
   ],
   "closed": [
@@ -4045,6 +4050,33 @@
       "pnl_dollar": 2.52,
       "pnl_pct": 5.04,
       "sell_reason": "AI thesis break: SELL \u2014 the market regime has shifted to BEAR, MACD remains bearish, and the 1-month return of -7.75% signals deteriorating momentum that threatens to erase gains and push toward the $215 risk level identified at entry."
+    },
+    {
+      "time": "2026-11-24 01:08",
+      "ticker": "META",
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "shares": NaN,
+      "price": NaN,
+      "cost": NaN,
+      "target": 845.38,
+      "stop_loss": 520.0,
+      "score": 8,
+      "conviction": "medium",
+      "reasoning": "META's exceptional fundamentals \u2014 26% revenue growth, 31% margins, and a compelling 16.75x forward P/E \u2014 justify entry despite weak near-term technicals, as the market appears to be mispricing deceleration risk. A beat-and-raise on Q2 ad revenue with AI monetization color would be the catalyst to break the current consolidation and drive toward the $845 analyst target.",
+      "key_risk": "A macro-driven ad spending pullback from recession fears or tariff uncertainty hitting SMB advertisers could flush the stock toward the $520 52-week range low.",
+      "earnings_play": false,
+      "trail_high": NaN,
+      "last_price": 687.34,
+      "last_pnl_pct": NaN,
+      "days_held": 18,
+      "status": "CLOSED",
+      "live": false,
+      "sell_price": 687.34,
+      "sell_time": "2026-12-12 06:40",
+      "pnl_dollar": NaN,
+      "pnl_pct": NaN,
+      "sell_reason": "AI thesis break: SELL \u2014 RSI at 80.2 signals extreme overbought conditions in a bear market regime, making a mean-reversion pullback highly probable and protecting gains prudent."
     }
   ],
   "portfolio_history": [
@@ -4659,21 +4691,25 @@
     {
       "date": "2026-12-11",
       "value": NaN
+    },
+    {
+      "date": "2026-12-12",
+      "value": NaN
     }
   ],
   "top_picks": [],
   "regime": "BEAR",
   "metrics": {
-    "win_rate": 35.8,
+    "win_rate": 35.2,
     "rolling_win_rate": 5.0,
     "avg_return": NaN,
     "sharpe": null,
     "max_drawdown": 7.18,
-    "total_trades": 53,
+    "total_trades": 54,
     "wins": 19,
-    "losses": 34,
+    "losses": 35,
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-11 08:25"
+  "last_run": "2026-12-12 06:48"
 }
