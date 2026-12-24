@@ -17,9 +17,9 @@
       "key_risk": "AI-driven ad monetization disappoints in Q2 guidance while elevated Capex continues scaling, compressing margins and triggering multiple contraction at 18.5x forward.",
       "earnings_play": false,
       "trail_high": NaN,
-      "last_price": 730.22,
+      "last_price": 736.89,
       "last_pnl_pct": NaN,
-      "days_held": 7,
+      "days_held": 8,
       "status": "OPEN",
       "live": false
     },
@@ -38,10 +38,10 @@
       "reasoning": "NVDA trades at trough multiples (8.4x forward P/E) on dominant AI infrastructure with 100%+ revenue growth, creating a compelling asymmetric entry despite broken technical structure. Bull market regime justifies initiating a medium-term position at deeply discounted levels with analyst consensus implying 66% upside.",
       "key_risk": "Further U.S.-China export restriction escalation on H20/datacenter chips could materially impair forward revenue estimates and push price below key support levels.",
       "earnings_play": false,
-      "trail_high": 140.81,
-      "last_price": 140.81,
-      "last_pnl_pct": 1.4,
-      "days_held": 0,
+      "trail_high": 141.83,
+      "last_price": 141.83,
+      "last_pnl_pct": 2.13,
+      "days_held": 1,
       "status": "OPEN",
       "live": false
     },
@@ -60,10 +60,10 @@
       "reasoning": "MSFT trades at a rare discount to intrinsic value with 19% revenue growth, 41% margins, and a 38.5% gap to analyst targets \u2014 the fundamental case is compelling at current levels. Azure AI re-acceleration above 30% remains the near-term catalyst to close the gap to the 50-day MA and restore institutional momentum.",
       "key_risk": "Price remains in no-man's land below the $498 50-day MA, and failure to show Azure growth re-acceleration could trigger a retest of 200-day MA support near $448.",
       "earnings_play": false,
-      "trail_high": 460.21,
-      "last_price": 460.21,
-      "last_pnl_pct": 0.29,
-      "days_held": 0,
+      "trail_high": 466.63,
+      "last_price": 466.63,
+      "last_pnl_pct": 1.69,
+      "days_held": 1,
       "status": "OPEN",
       "live": false
     },
@@ -82,10 +82,10 @@
       "reasoning": "AMZN trades at a compelling 22x P/E with AWS re-acceleration and advertising growth providing multi-year margin expansion runway, while the technical setup \u2014 above both MAs with RSI at 59.7 \u2014 leaves ample room before overbought conditions with breakout to new highs as path of least resistance. Bull regime with strong analyst conviction supports full Kelly sizing into this quality compounder at a historically cheap valuation.",
       "key_risk": "Macro deterioration or AWS growth deceleration could compress multiples rapidly given the stock's elevated sensitivity to rate and cloud-spend cycles.",
       "earnings_play": false,
-      "trail_high": 273.24,
-      "last_price": 273.24,
-      "last_pnl_pct": 0.34,
-      "days_held": 0,
+      "trail_high": 274.21,
+      "last_price": 274.21,
+      "last_pnl_pct": 0.69,
+      "days_held": 1,
       "status": "OPEN",
       "live": false
     },
@@ -104,10 +104,10 @@
       "reasoning": "GOOG trades at a compelling 14.7x P/E with 24.7% revenue growth and 50% margins, representing genuine fundamental mispricing at a 37% discount to analyst targets. Bull market regime enables entry despite technical headwinds, with MACD bullish cross and mean-reversion momentum providing a tactical entry near key support.",
       "key_risk": "Failure to reclaim MA50 at $291.75 would confirm the dead-cat bounce thesis, while AI-driven Search revenue cannibalization remains the structural overhang that could invalidate the fundamental bull case.",
       "earnings_play": false,
-      "trail_high": 285.5,
-      "last_price": 285.5,
-      "last_pnl_pct": 0.04,
-      "days_held": 0,
+      "trail_high": 289.2,
+      "last_price": 289.2,
+      "last_pnl_pct": 1.33,
+      "days_held": 1,
       "status": "OPEN",
       "live": false
     }
@@ -5279,18 +5279,32 @@
     {
       "date": "2026-12-23",
       "value": NaN
+    },
+    {
+      "date": "2026-12-24",
+      "value": NaN
     }
   ],
   "top_picks": [
+    {
+      "ticker": "AAPL",
+      "score": 7,
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "conviction": "medium",
+      "reasoning": "AAPL sits constructively atop MA50 with positive MACD recovery and above-average accumulation volume in a bull regime, supporting a measured long entry. Neutral RSI leaves room for re-acceleration toward the 52-week high resistance zone near $360 without overbought risk.",
+      "price_target": 360.0,
+      "key_risk": "Analyst target implies only 1.3% upside and a double-top failure at $355\u2013361 resistance could trigger a sharp reversal given the stretched 38.5x trailing multiple."
+    },
     {
       "ticker": "AMD",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "AMD trades at a reasonable 27.6x forward P/E with 44.7% revenue growth and a strong analyst consensus target of $643, offering compelling risk/reward if the MI300X data center ramp accelerates. BULL regime allows full Kelly sizing despite the near-term technical hesitation just below the 50-DMA, as the 200-DMA at $455 provides a solid structural floor.",
+      "reasoning": "AMD's 44.7% revenue growth and compelling 27x forward P/E against a $643 analyst target offer meaningful upside in a confirmed bull regime, with the MI300X AI accelerator ramp providing a credible fundamental catalyst. Entry here between the 50-day and 200-day MAs accepts near-term choppiness in exchange for a favorable risk/reward if the stock reclaims $485 on volume.",
       "price_target": 580.0,
-      "key_risk": "The 3-month -20.66% decline suggests this bounce could be a dead-cat pattern that fades back toward $450\u2013$460 if AI chip demand data disappoints or macro conditions tighten."
+      "key_risk": "Failure to reclaim $485 on conviction volume or any negative MI300X demand signals could trigger a swift retest of the $420\u2013440 zone, invalidating the recovery thesis."
     },
     {
       "ticker": "PLTR",
@@ -5298,19 +5312,9 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "PLTR trades in a clean bull structure with elite margins, accelerating AI-driven commercial revenue, and positive MACD momentum pressing into ATH breakout territory near $213 \u2014 a confirmed breakout opens room toward analyst targets. Bull regime permits entry at score 7 with disciplined position sizing given the extended 44% one-month surge and 81x forward multiple leaving no room for error.",
+      "reasoning": "PLTR's bull-market structure, 50%+ operating margins, and AI/defense contract pipeline support continued upside despite near-term overbought conditions near the 52-week high resistance at $212.94. A breakout above $213 on volume would confirm the next leg higher toward analyst targets, while the BULL regime justifies maintaining exposure at reduced Kelly sizing given elevated RSI.",
       "price_target": 220.0,
-      "key_risk": "A failure to break $212.94 ATH resistance or any earnings guidance softness on U.S. commercial growth could trigger a violent mean-reversion toward the 50-day MA near $180."
-    },
-    {
-      "ticker": "TSM",
-      "score": 7,
-      "action": "BUY",
-      "strategy": "MEDIUM",
-      "conviction": "medium",
-      "reasoning": "TSM trades at a compelling 14.9x forward P/E with 51% gross margins and 51% revenue growth, offering a significant discount to analyst intrinsic value amid AI/HPC secular demand tailwinds. MACD turning bullish and RSI recovering from oversold levels suggest near-term downside is exhausted, with BULL regime supporting full Kelly entry despite structural MA headwinds.",
-      "price_target": 450.0,
-      "key_risk": "U.S.-China geopolitical escalation or Taiwan Strait tensions could immediately reprice the existing geopolitical risk premium, extending the -21% 6M drawdown further before fundamentals reassert."
+      "key_risk": "RSI at 75.8 and a 29% one-month surge signal late-stage momentum peaking, with meaningful mean-reversion risk if the $213 resistance holds and macro conditions shift risk-off."
     }
   ],
   "regime": "BULL",
@@ -5326,5 +5330,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-23 21:53"
+  "last_run": "2026-12-24 19:45"
 }
