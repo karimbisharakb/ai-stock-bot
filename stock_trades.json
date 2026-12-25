@@ -2,28 +2,6 @@
   "cash": NaN,
   "positions": [
     {
-      "time": "2026-12-16 07:51",
-      "ticker": "META",
-      "action": "BUY",
-      "strategy": "MEDIUM",
-      "shares": NaN,
-      "price": NaN,
-      "cost": NaN,
-      "target": 843.0,
-      "stop_loss": 680.0,
-      "score": 8,
-      "conviction": "medium",
-      "reasoning": "META trades at a compelling 18.5x forward on 26% revenue growth with AI monetization via Advantage+ providing a credible near-term earnings power catalyst; analyst consensus at $843 implies meaningful upside above prior highs. Positive MACD in a sideways regime with strong fundamentals meets the score-8 threshold for entry despite polluted price data.",
-      "key_risk": "AI-driven ad monetization disappoints in Q2 guidance while elevated Capex continues scaling, compressing margins and triggering multiple contraction at 18.5x forward.",
-      "earnings_play": false,
-      "trail_high": NaN,
-      "last_price": 736.89,
-      "last_pnl_pct": NaN,
-      "days_held": 8,
-      "status": "OPEN",
-      "live": false
-    },
-    {
       "time": "2026-12-23 19:40",
       "ticker": "NVDA",
       "action": "BUY",
@@ -41,7 +19,7 @@
       "trail_high": 141.83,
       "last_price": 141.83,
       "last_pnl_pct": 2.13,
-      "days_held": 1,
+      "days_held": 2,
       "status": "OPEN",
       "live": false
     },
@@ -63,7 +41,7 @@
       "trail_high": 466.63,
       "last_price": 466.63,
       "last_pnl_pct": 1.69,
-      "days_held": 1,
+      "days_held": 2,
       "status": "OPEN",
       "live": false
     },
@@ -85,7 +63,7 @@
       "trail_high": 274.21,
       "last_price": 274.21,
       "last_pnl_pct": 0.69,
-      "days_held": 1,
+      "days_held": 2,
       "status": "OPEN",
       "live": false
     },
@@ -107,7 +85,29 @@
       "trail_high": 289.2,
       "last_price": 289.2,
       "last_pnl_pct": 1.33,
-      "days_held": 1,
+      "days_held": 2,
+      "status": "OPEN",
+      "live": false
+    },
+    {
+      "time": "2026-12-25 19:25",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "shares": 0.1446,
+      "price": 345.67,
+      "cost": 49.98,
+      "target": 362.0,
+      "stop_loss": 328.0,
+      "score": 7,
+      "conviction": "medium",
+      "reasoning": "Bull market regime with intact long-term structure above MA200 and bullish MACD supports a tactical entry at MA50 consolidation with limited downside risk. RSI near 50 and volume confirmation suggest a coiled setup with asymmetric potential toward the 52-week high of $361.",
+      "key_risk": "Analyst consensus implies only ~1.4% upside to target, meaning any macro or sector rotation headwind could stall price action and trap buyers in a low-conviction range.",
+      "earnings_play": false,
+      "trail_high": 345.67,
+      "last_price": 345.67,
+      "last_pnl_pct": 0.0,
+      "days_held": 0,
       "status": "OPEN",
       "live": false
     }
@@ -3057,6 +3057,55 @@
       "days_held": 0,
       "status": "OPEN",
       "live": false
+    },
+    {
+      "time": "2026-12-16 07:51",
+      "ticker": "META",
+      "action": "SELL",
+      "strategy": "MEDIUM",
+      "shares": NaN,
+      "price": NaN,
+      "cost": NaN,
+      "target": 843.0,
+      "stop_loss": 680.0,
+      "score": 8,
+      "conviction": "medium",
+      "reasoning": "META trades at a compelling 18.5x forward on 26% revenue growth with AI monetization via Advantage+ providing a credible near-term earnings power catalyst; analyst consensus at $843 implies meaningful upside above prior highs. Positive MACD in a sideways regime with strong fundamentals meets the score-8 threshold for entry despite polluted price data.",
+      "key_risk": "AI-driven ad monetization disappoints in Q2 guidance while elevated Capex continues scaling, compressing margins and triggering multiple contraction at 18.5x forward.",
+      "earnings_play": false,
+      "trail_high": NaN,
+      "last_price": 736.89,
+      "last_pnl_pct": NaN,
+      "days_held": 9,
+      "status": "CLOSED",
+      "live": false,
+      "sell_price": 736.89,
+      "sell_time": "2026-12-25 19:24",
+      "pnl_dollar": NaN,
+      "pnl_pct": NaN,
+      "sell_reason": "AI thesis break: SELL \u2014 RSI at 78.5 signals overbought conditions and with a 25% 1-month surge already captured, locking in gains here manages the risk of a mean-reversion pullback, especially with 3M return still negative suggesting the broader trend remains fragile."
+    },
+    {
+      "time": "2026-12-25 19:25",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "shares": 0.1446,
+      "price": 345.67,
+      "cost": 49.98,
+      "target": 362.0,
+      "stop_loss": 328.0,
+      "score": 7,
+      "conviction": "medium",
+      "reasoning": "Bull market regime with intact long-term structure above MA200 and bullish MACD supports a tactical entry at MA50 consolidation with limited downside risk. RSI near 50 and volume confirmation suggest a coiled setup with asymmetric potential toward the 52-week high of $361.",
+      "key_risk": "Analyst consensus implies only ~1.4% upside to target, meaning any macro or sector rotation headwind could stall price action and trap buyers in a low-conviction range.",
+      "earnings_play": false,
+      "trail_high": 345.67,
+      "last_price": 345.67,
+      "last_pnl_pct": 0.0,
+      "days_held": 0,
+      "status": "OPEN",
+      "live": false
     }
   ],
   "closed": [
@@ -4633,6 +4682,33 @@
       "pnl_dollar": NaN,
       "pnl_pct": NaN,
       "sell_reason": "AI thesis break: SELL \u2013 bearish MACD persists and the market regime has shifted to BEAR, invalidating the SIDEWAYS thesis this trade was structured around."
+    },
+    {
+      "time": "2026-12-16 07:51",
+      "ticker": "META",
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "shares": NaN,
+      "price": NaN,
+      "cost": NaN,
+      "target": 843.0,
+      "stop_loss": 680.0,
+      "score": 8,
+      "conviction": "medium",
+      "reasoning": "META trades at a compelling 18.5x forward on 26% revenue growth with AI monetization via Advantage+ providing a credible near-term earnings power catalyst; analyst consensus at $843 implies meaningful upside above prior highs. Positive MACD in a sideways regime with strong fundamentals meets the score-8 threshold for entry despite polluted price data.",
+      "key_risk": "AI-driven ad monetization disappoints in Q2 guidance while elevated Capex continues scaling, compressing margins and triggering multiple contraction at 18.5x forward.",
+      "earnings_play": false,
+      "trail_high": NaN,
+      "last_price": 736.89,
+      "last_pnl_pct": NaN,
+      "days_held": 9,
+      "status": "CLOSED",
+      "live": false,
+      "sell_price": 736.89,
+      "sell_time": "2026-12-25 19:24",
+      "pnl_dollar": NaN,
+      "pnl_pct": NaN,
+      "sell_reason": "AI thesis break: SELL \u2014 RSI at 78.5 signals overbought conditions and with a 25% 1-month surge already captured, locking in gains here manages the risk of a mean-reversion pullback, especially with 3M return still negative suggesting the broader trend remains fragile."
     }
   ],
   "portfolio_history": [
@@ -5283,18 +5359,22 @@
     {
       "date": "2026-12-24",
       "value": NaN
+    },
+    {
+      "date": "2026-12-25",
+      "value": NaN
     }
   ],
   "top_picks": [
     {
-      "ticker": "AAPL",
+      "ticker": "META",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "AAPL is coiling constructively above both MA50 and MA200 in a bull regime with MACD confirming bullish bias and elevated volume suggesting accumulation rather than distribution. However, the analyst target implies only 1.3% upside with stretched valuation at 38.5x trailing P/E, so position sizing should be modest pending a fresh catalyst.",
-      "price_target": 350.33,
-      "key_risk": "China revenue deterioration from US-China trade escalation or continued Huawei market share gains could materially compress both earnings and multiple simultaneously."
+      "reasoning": "META trades at a reasonable 20.7x forward P/E for a business compounding revenue at 26% with expanding AI monetization optionality through Advantage+ and Llama, making fundamentals a durable anchor despite near-term technical overextension. A BULL regime with strong analyst conviction at $840 supports entering a measured position with a stop below the recent consolidation zone, accepting short-term volatility risk for medium-term upside.",
+      "price_target": 840.0,
+      "key_risk": "RSI at 78.5 with below-average volume signals late-stage momentum exhaustion, and any Q2 guidance miss or capex surprise could trigger a sharp mean-reversion toward the $680\u2013700 range."
     },
     {
       "ticker": "AMD",
@@ -5302,9 +5382,9 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "Bull regime with strong analyst consensus at $643 and 44.7% revenue growth supports a medium-term position, while forward P/E of 27x offers reasonable valuation if the AI data center ramp executes. Entry here near 200-DMA support with a defined stop provides asymmetric upside despite near-term compression.",
-      "price_target": 600.0,
-      "key_risk": "Any AMD MI300X adoption slowdown or guidance cut relative to NVIDIA would trigger a violent de-rating from an already fragile margin and high-debt structure."
+      "reasoning": "AMD trades at a reasonable 27x forward P/E with 44.7% revenue growth and a 33.7% upside to analyst targets, offering asymmetric risk-reward if MI300X adoption data accelerates into Q3. BULL regime allows full Kelly sizing and the 200-DMA at $458 provides a structural floor for a defined-risk entry.",
+      "price_target": 580.0,
+      "key_risk": "Counter-trend bounce with below-average volume and negative 3M/6M momentum could resume downside toward $380 if AI GPU market share fails to materialize against NVIDIA."
     },
     {
       "ticker": "PLTR",
@@ -5312,23 +5392,23 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "PLTR's elite margin profile, AI/government revenue mix, and confirmed bull trend support continued upside toward analyst targets despite overbought RSI. BULL regime allows full Kelly sizing, but position sizing should respect the asymmetric downside risk at 139x trailing P/E near 52-week highs.",
+      "reasoning": "PLTR's best-in-class AI infrastructure positioning, 50%+ operating margins, and bullish macro regime justify a reduced position despite overbought RSI near 52-week highs. Full Kelly sizing is permitted in BULL regime, but decelerating momentum and thin volume at resistance warrant disciplined entry with tight stop at MA50 support.",
       "price_target": 220.0,
-      "key_risk": "Any deceleration in U.S. commercial revenue growth or guidance softness at the next earnings print could trigger violent multiple compression from an already stretched 82x forward P/E."
+      "key_risk": "A U.S. defense budget resolution or DoD AI spending cut could instantly collapse the growth multiple that underpins this valuation, triggering a rapid 15-20% drawdown."
     }
   ],
   "regime": "BULL",
   "metrics": {
-    "win_rate": 32.2,
+    "win_rate": 31.7,
     "rolling_win_rate": 5.0,
     "avg_return": NaN,
     "sharpe": null,
     "max_drawdown": 7.18,
-    "total_trades": 59,
+    "total_trades": 60,
     "wins": 19,
-    "losses": 40,
+    "losses": 41,
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-24 21:54"
+  "last_run": "2026-12-25 19:32"
 }
