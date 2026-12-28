@@ -16,10 +16,10 @@
       "reasoning": "NVDA trades at trough multiples (8.4x forward P/E) on dominant AI infrastructure with 100%+ revenue growth, creating a compelling asymmetric entry despite broken technical structure. Bull market regime justifies initiating a medium-term position at deeply discounted levels with analyst consensus implying 66% upside.",
       "key_risk": "Further U.S.-China export restriction escalation on H20/datacenter chips could materially impair forward revenue estimates and push price below key support levels.",
       "earnings_play": false,
-      "trail_high": 141.83,
-      "last_price": 141.83,
-      "last_pnl_pct": 2.13,
-      "days_held": 2,
+      "trail_high": 141.85,
+      "last_price": 141.85,
+      "last_pnl_pct": 2.15,
+      "days_held": 5,
       "status": "OPEN",
       "live": false
     },
@@ -39,9 +39,9 @@
       "key_risk": "Price remains in no-man's land below the $498 50-day MA, and failure to show Azure growth re-acceleration could trigger a retest of 200-day MA support near $448.",
       "earnings_play": false,
       "trail_high": 466.63,
-      "last_price": 466.63,
-      "last_pnl_pct": 1.69,
-      "days_held": 2,
+      "last_price": 463.73,
+      "last_pnl_pct": 1.06,
+      "days_held": 5,
       "status": "OPEN",
       "live": false
     },
@@ -61,9 +61,9 @@
       "key_risk": "Macro deterioration or AWS growth deceleration could compress multiples rapidly given the stock's elevated sensitivity to rate and cloud-spend cycles.",
       "earnings_play": false,
       "trail_high": 274.21,
-      "last_price": 274.21,
-      "last_pnl_pct": 0.69,
-      "days_held": 2,
+      "last_price": 274.04,
+      "last_pnl_pct": 0.63,
+      "days_held": 5,
       "status": "OPEN",
       "live": false
     },
@@ -83,9 +83,9 @@
       "key_risk": "Failure to reclaim MA50 at $291.75 would confirm the dead-cat bounce thesis, while AI-driven Search revenue cannibalization remains the structural overhang that could invalidate the fundamental bull case.",
       "earnings_play": false,
       "trail_high": 289.2,
-      "last_price": 289.2,
-      "last_pnl_pct": 1.33,
-      "days_held": 2,
+      "last_price": 285.76,
+      "last_pnl_pct": 0.13,
+      "days_held": 5,
       "status": "OPEN",
       "live": false
     },
@@ -105,9 +105,9 @@
       "key_risk": "Analyst consensus implies only ~1.4% upside to target, meaning any macro or sector rotation headwind could stall price action and trap buyers in a low-conviction range.",
       "earnings_play": false,
       "trail_high": 345.67,
-      "last_price": 345.67,
-      "last_pnl_pct": 0.0,
-      "days_held": 0,
+      "last_price": 343.76,
+      "last_pnl_pct": -0.55,
+      "days_held": 3,
       "status": "OPEN",
       "live": false
     }
@@ -5363,38 +5363,42 @@
     {
       "date": "2026-12-25",
       "value": NaN
+    },
+    {
+      "date": "2026-12-28",
+      "value": NaN
     }
   ],
   "top_picks": [
-    {
-      "ticker": "PLTR",
-      "score": 8,
-      "action": "BUY",
-      "strategy": "MEDIUM",
-      "conviction": "medium",
-      "reasoning": "PLTR's confirmed uptrend, AI/government data moat, 50%+ margins, and 96% revenue growth justify a bull-regime entry with a breakout above $212.94 as the near-term catalyst. Overbought RSI and parabolic 1M surge warrant reduced position sizing and disciplined stop placement near the 50-DMA.",
-      "price_target": 220.0,
-      "key_risk": "Any DOGE-driven federal contract freeze or defense budget headline could crater a stock priced at 82x forward earnings with no valuation cushion."
-    },
     {
       "ticker": "META",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "META's rare combination of 26% revenue growth, 31% operating margins, and a ~20.7x forward P/E makes it fundamentally undervalued relative to peers, with the $840 analyst consensus providing a credible target. RSI at 78.5 and softening volume suggest a near-term pullback toward $680\u2013$700 is likely, making a scaled entry preferable with the stop below that consolidation zone.",
-      "price_target": 840.0,
-      "key_risk": "A sharp mean-reversion pullback ahead of Q2 earnings, where any miss on AI monetization or elevated Reality Labs burn guidance could invalidate the recent 25% run and compress the multiple."
+      "reasoning": "META trades at a compelling 20.5x forward P/E for a business delivering 26% revenue growth and 31% operating margins, with a $841 analyst target supported by strong buy consensus and AI monetization tailwinds across its massive user ecosystem. The overbought RSI at 72.1 and low-volume momentum spike warrant a scaled entry with a stop near the $680 support zone to allow for the likely near-term consolidation.",
+      "price_target": 841.0,
+      "key_risk": "A short-term pullback to $680\u2013$695 is probable given the compressed 1-month spike on fading volume, and any Q2 earnings miss on AI monetization metrics could accelerate the drawdown beyond the stop."
     },
     {
-      "ticker": "TSM",
+      "ticker": "AMD",
       "score": 7,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "TSM's 14.9x forward P/E with 51% gross margins and 51% revenue growth represents a rare quality/value dislocation, with the $592 analyst target providing 70%+ upside credibly backed by 2nm and advanced packaging dominance. The MACD bullish signal and selling exhaustion at deeply oversold levels suggest mean-reversion potential, and the BULL market regime supports entry despite technical weakness.",
-      "price_target": 450.0,
-      "key_risk": "U.S.-China geopolitical escalation over Taiwan remains the dominant tail risk that could override all fundamental strength and render price targets irrelevant overnight."
+      "reasoning": "AMD trades at a compelling 27x forward P/E against 44.7% revenue growth with price holding above both key moving averages and analyst consensus pointing to 33% upside on MI300X AI accelerator momentum. BULL regime enables entry here despite low-conviction volume, with the forward growth story justifying a medium-term hold toward the $600 target.",
+      "price_target": 600.0,
+      "key_risk": "Beta of 2.0 means any negative hyperscaler AI capex guidance or NVIDIA supply normalization could trigger a 15-20% drawdown rapidly, amplified by the elevated 13.5x D/E leverage."
+    },
+    {
+      "ticker": "PLTR",
+      "score": 7,
+      "action": "BUY",
+      "strategy": "MEDIUM",
+      "conviction": "medium",
+      "reasoning": "PLTR's AI/AIP contract momentum and 50%+ operating margins justify continued premium pricing in a bull regime, with analyst targets and bullish MACD supporting upside toward the $224 target. RSI at 74.6 and thin volume near 52-week highs warrant reduced sizing, but the growth quality story remains intact above the $195 support bias.",
+      "price_target": 224.0,
+      "key_risk": "Federal budget uncertainty or DOGE-related defense contract cuts could rapidly compress the 145x multiple before any technical warning, triggering a sharp mean-reversion."
     }
   ],
   "regime": "BULL",
@@ -5410,5 +5414,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-25 21:55"
+  "last_run": "2026-12-28 23:36"
 }
