@@ -17,8 +17,8 @@
       "key_risk": "Further U.S.-China export restriction escalation on H20/datacenter chips could materially impair forward revenue estimates and push price below key support levels.",
       "earnings_play": false,
       "trail_high": 141.85,
-      "last_price": 139.93,
-      "last_pnl_pct": 0.76,
+      "last_price": 140.11,
+      "last_pnl_pct": 0.89,
       "days_held": 6,
       "status": "OPEN",
       "live": false
@@ -39,8 +39,8 @@
       "key_risk": "Price remains in no-man's land below the $498 50-day MA, and failure to show Azure growth re-acceleration could trigger a retest of 200-day MA support near $448.",
       "earnings_play": false,
       "trail_high": 466.63,
-      "last_price": 461.92,
-      "last_pnl_pct": 0.67,
+      "last_price": 461.84,
+      "last_pnl_pct": 0.65,
       "days_held": 6,
       "status": "OPEN",
       "live": false
@@ -61,8 +61,8 @@
       "key_risk": "Macro deterioration or AWS growth deceleration could compress multiples rapidly given the stock's elevated sensitivity to rate and cloud-spend cycles.",
       "earnings_play": false,
       "trail_high": 274.21,
-      "last_price": 273.96,
-      "last_pnl_pct": 0.6,
+      "last_price": 273.99,
+      "last_pnl_pct": 0.61,
       "days_held": 6,
       "status": "OPEN",
       "live": false
@@ -83,8 +83,8 @@
       "key_risk": "Failure to reclaim MA50 at $291.75 would confirm the dead-cat bounce thesis, while AI-driven Search revenue cannibalization remains the structural overhang that could invalidate the fundamental bull case.",
       "earnings_play": false,
       "trail_high": 289.2,
-      "last_price": 281.85,
-      "last_pnl_pct": -1.24,
+      "last_price": 281.75,
+      "last_pnl_pct": -1.28,
       "days_held": 6,
       "status": "OPEN",
       "live": false
@@ -105,8 +105,8 @@
       "key_risk": "Limited upside to analyst target (~1.9%) combined with rich valuation at 32.5x forward P/E leaves little margin for error if Apple Intelligence adoption disappoints or China revenue deteriorates further.",
       "earnings_play": false,
       "trail_high": 343.68,
-      "last_price": 343.68,
-      "last_pnl_pct": 0.0,
+      "last_price": 343.4,
+      "last_pnl_pct": -0.08,
       "days_held": 0,
       "status": "OPEN",
       "live": false
@@ -5452,13 +5452,13 @@
   "top_picks": [
     {
       "ticker": "META",
-      "score": 7,
+      "score": 8,
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "META trades at a compelling 20.3x forward P/E with 26% revenue growth and durable AI-driven ad monetization, offering 16.7% upside to analyst target with strong structural support well above both key moving averages. Bull regime warrants entry despite near-term consolidation, as fundamentals and trend remain intact with the stock digesting gains rather than breaking down.",
-      "price_target": 840.88,
-      "key_risk": "Accelerated AI capex guidance beyond the $35-40B Street estimate at next earnings could trigger rapid multiple compression and invalidate the thesis."
+      "reasoning": "META offers a rare combination of 26% revenue growth, 31% margins, and 20x forward earnings in a confirmed bull regime with strong analyst conviction and 16.5% upside to consensus target. RSI at 67.6 with positive MACD confirms trend momentum without overbought conditions, and the MA50/MA200 spread provides a solid technical foundation for continuation.",
+      "price_target": 840.0,
+      "key_risk": "Low volume (0.63x ratio) and negative 3-month return suggest distribution at current levels, and failure to demonstrate clear AI monetization in the upcoming Q2 earnings print could stall the next breakout leg."
     },
     {
       "ticker": "AMD",
@@ -5466,9 +5466,9 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "AMD's 35% analyst upside, 44.7% revenue growth, and bullish MACD in a bull regime justify a medium-term position, with the MI300X AI accelerator ramp as the primary re-rating catalyst. Entry here between the 50/200-DMA offers a defined risk setup with meaningful asymmetry if the stock reclaims $483 on volume.",
+      "reasoning": "AMD's 27x forward P/E is reasonable given 44.7% revenue growth and a strong AI/data center catalyst in MI300X, with the analyst consensus implying 35% upside from current levels in a confirmed bull regime. The setup requires patience as price must reclaim MA50 at $482.85 on volume, but the medium-term risk/reward favors a measured entry here.",
       "price_target": 580.0,
-      "key_risk": "Failure to reclaim $483 on volume or disappointing MI300X hyperscaler adoption data could expose AMD to a retest of $440 support, invalidating the recovery thesis."
+      "key_risk": "Counter-trend rally within a broader 3-6 month downtrend loses momentum before MA50 reclaim, triggering a retest of MA200 or worse if MI300X hyperscaler adoption disappoints."
     },
     {
       "ticker": "PLTR",
@@ -5476,9 +5476,9 @@
       "action": "BUY",
       "strategy": "MEDIUM",
       "conviction": "medium",
-      "reasoning": "PLTR's elite margin profile, 96% revenue growth, and dominant AI/government positioning justify continued premium pricing in a bull regime with positive MACD confirmation. However, RSI at 71.9 near the 52-week high of $212.94 warrants a reduced position size as momentum decelerates and a breakout-or-rejection inflection approaches.",
+      "reasoning": "PLTR's elite margin profile, accelerating AI/government contract pipeline, and confirmed bull structure above key moving averages support continued upside despite overbought RSI near resistance. Full Kelly applies in BULL regime, but position sizing should be tempered given momentum deceleration, below-average volume, and extreme valuation leaving no room for error.",
       "price_target": 220.0,
-      "key_risk": "Federal budget uncertainty, DOGE-driven contract scrutiny, or any execution miss at 81x forward earnings could trigger a sharp de-rating from stretched sentiment-heavy valuation."
+      "key_risk": "AI sentiment multiple compression or any guidance miss could trigger a violent 20-30% drawdown given 146x trailing P/E and high beta of 1.637."
     }
   ],
   "regime": "BULL",
@@ -5494,5 +5494,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-29 21:02"
+  "last_run": "2026-12-29 22:40"
 }
