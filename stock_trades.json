@@ -17,8 +17,8 @@
       "key_risk": "Price remains in no-man's land below the $498 50-day MA, and failure to show Azure growth re-acceleration could trigger a retest of 200-day MA support near $448.",
       "earnings_play": false,
       "trail_high": 466.63,
-      "last_price": 457.2,
-      "last_pnl_pct": -0.36,
+      "last_price": 457.31,
+      "last_pnl_pct": -0.34,
       "days_held": 8,
       "status": "OPEN",
       "live": false
@@ -5599,5 +5599,5 @@
     "underperforming": true
   },
   "pnl": NaN,
-  "last_run": "2026-12-31 20:46"
+  "last_run": "2026-12-31 22:34"
 }
